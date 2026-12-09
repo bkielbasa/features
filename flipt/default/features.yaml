@@ -21,6 +21,13 @@ flags:
       enabled: false
       metadata:
         team: dse
+      variants:
+        - key: dark
+          attachment: {}
+        - key: light
+          attachment: {}
+        - key: transparent
+          attachment: {}
 segments:
     - key: dse-devs
       name: dse-devs
