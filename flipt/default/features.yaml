@@ -18,7 +18,7 @@ flags:
     - key: layout
       name: layout
       type: VARIANT_FLAG_TYPE
-      enabled: false
+      enabled: true
       metadata:
         team: dse
       variants:
