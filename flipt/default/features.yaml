@@ -16,4 +16,9 @@ flags:
 segments:
     - key: dse-devs
       name: dse-devs
+      constraints:
+        - type: STRING_COMPARISON_TYPE
+          property: foo
+          operator: eq
+          value: bar
       match_type: ALL_MATCH_TYPE
