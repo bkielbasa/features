@@ -1,4 +1,4 @@
 version: "1.6"
 namespace:
   key: dee-dev
-  name: dee-dev
+  name: dse-dev
