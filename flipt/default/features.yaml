@@ -22,7 +22,8 @@ flags:
       metadata:
         team: dse
       variants:
-        - key: dark
+        - default: true
+          key: dark
           attachment: {}
         - key: light
           attachment: {}
