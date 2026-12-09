@@ -15,6 +15,12 @@ flags:
                 - dse-devs
             operator: OR_SEGMENT_OPERATOR
             value: true
+    - key: layout
+      name: layout
+      type: VARIANT_FLAG_TYPE
+      enabled: false
+      metadata:
+        team: dse
 segments:
     - key: dse-devs
       name: dse-devs
