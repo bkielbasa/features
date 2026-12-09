@@ -1,4 +1,9 @@
 version: "1.6"
 namespace:
-  key: dee-prod
-  name: dse-prod
+    key: dee-prod
+    name: dse-prod
+flags:
+    - key: one
+      name: one
+      type: VARIANT_FLAG_TYPE
+      enabled: false
