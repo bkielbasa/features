@@ -6,4 +6,4 @@ flags:
     - key: one
       name: one
       type: VARIANT_FLAG_TYPE
-      enabled: false
+      enabled: true
