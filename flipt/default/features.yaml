@@ -13,3 +13,7 @@ flags:
         - threshold:
             percentage: 50
             value: true
+segments:
+    - key: dse-devs
+      name: dse-devs
+      match_type: ALL_MATCH_TYPE
