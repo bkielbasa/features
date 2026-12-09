@@ -1,0 +1,9 @@
+version: "1.6"
+namespace:
+    key: default
+    name: Default
+flags:
+    - key: foo
+      name: foo
+      type: BOOLEAN_FLAG_TYPE
+      enabled: false
