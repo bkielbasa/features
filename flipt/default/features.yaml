@@ -45,4 +45,8 @@ segments:
           property: foo
           operator: eq
           value: bar
-      match_type: ALL_MATCH_TYPE
+        - type: STRING_COMPARISON_TYPE
+          property: cwid
+          operator: eq
+          value: OURHX
+      match_type: ANY_MATCH_TYPE
