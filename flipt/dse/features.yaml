@@ -1,0 +1,4 @@
+version: "1.6"
+namespace:
+  key: dse
+  name: dse
