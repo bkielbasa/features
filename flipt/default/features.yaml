@@ -9,3 +9,7 @@ flags:
       enabled: false
       metadata:
         bar: footer
+      rollouts:
+        - threshold:
+            percentage: 50
+            value: true
