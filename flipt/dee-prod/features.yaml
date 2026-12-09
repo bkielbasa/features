@@ -1,4 +1,4 @@
 version: "1.6"
 namespace:
   key: dee-prod
-  name: dee-prod
+  name: dse-prod
