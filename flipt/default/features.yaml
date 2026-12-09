@@ -29,6 +29,14 @@ flags:
           attachment: {}
         - key: transparent
           attachment: {}
+      rules:
+        - segment:
+            keys:
+                - dse-devs
+            operator: OR_SEGMENT_OPERATOR
+          distributions:
+            - variant: light
+              rollout: 100
 segments:
     - key: dse-devs
       name: dse-devs
