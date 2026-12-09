@@ -10,8 +10,10 @@ flags:
       metadata:
         bar: footer
       rollouts:
-        - threshold:
-            percentage: 50
+        - segment:
+            keys:
+                - dse-devs
+            operator: OR_SEGMENT_OPERATOR
             value: true
 segments:
     - key: dse-devs
