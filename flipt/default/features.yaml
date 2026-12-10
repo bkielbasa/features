@@ -4,7 +4,7 @@ namespace:
     name: Default
 flags:
     - key: foo
-      name: foo
+      name: foo2
       type: BOOLEAN_FLAG_TYPE
       enabled: false
       metadata:
